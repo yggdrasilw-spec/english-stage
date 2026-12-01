@@ -118,6 +118,8 @@ h2{margin:0;font-size:26px;font-weight:900}
 <section class="scr on" id="start">
  <div class="demo" id="demo"><span class="blob">ba</span><span class="blob hot">na</span><span class="blob">na</span></div>
  <h1>アクセントを<br>聞き分けろ！</h1>
+<span data-edu-feedback="edu-english-accent" data-edu-title="アクセントを聞き分けろ！" data-edu-version="a895987" data-edu-compact=""></span>
+
  <p class="sub" id="sub">英語には、強く言うところがあるよ。<br>耳をすまして、見つけよう。</p>
  <div class="chips modes"><button class="chip" id="m0"></button><button class="chip" id="m1"></button></div>
  <button class="cta" id="go">スタート</button>
@@ -327,5 +329,7 @@ addEventListener('keydown',e=>{if(!$('#play').classList.contains('on'))return;if
 document.addEventListener('click',event=>{const button=event.target.closest('[data-j]');if(!button||mq||locked||answered)return;const word=W[i];window.recordWordEvidence({en:word.w,ja:word.jp,skill:'accent',quality:Number(button.dataset.j)===word.k?'correct':'wrong',source:'accent'});},true);
 chips();modeUi();
 </script>
+
+<script type="module" data-edu-feedback-loader src="https://yggdrasilw-spec.github.io/sonohoka/edu-feedback/v1/feedback.mjs"></script>
 </body>
 </html>

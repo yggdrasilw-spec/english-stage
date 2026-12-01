@@ -114,6 +114,8 @@ button:hover,button:focus-visible{background:rgba(79,216,255,.2);outline:0;box-s
 <div id="tL" aria-hidden="true"><i class="tv"></i><i class="fl"></i></div>
 <div class="ov on" id="vT">
 <div class="tk"><h1 class="lg" id="lg"></h1><div class="rl"><i></i><b></b><i></i></div><p class="ja">英単語シューティング</p><p class="tg">聞いて、見つけて、撃ち抜く</p></div>
+<span data-edu-feedback="edu-english-word-nova" data-edu-title="WORD NOVA" data-edu-version="a895987" data-edu-compact=""></span>
+
 <div class="tb"><div class="go"><i class="gl"></i><button id="bS">TAP TO START</button></div>
 <button id="bQ">音なし（字幕）：オフ</button>
 <p class="sub ft"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3M4 15h3v5H5a1 1 0 0 1-1-1zM20 15h-3v5h2a1 1 0 0 0 1-1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>イヤホンをつけてね　Earphones recommended</span></p>
@@ -514,4 +516,6 @@ $('bR').onclick=replay;$('bH').onclick=hint;$('bP').onclick=()=>pause(1);$('bM')
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause(1)});
 titleIn(1);requestAnimationFrame(frame);
 })();
-</script></body></html>
+</script>
+<script type="module" data-edu-feedback-loader src="https://yggdrasilw-spec.github.io/sonohoka/edu-feedback/v1/feedback.mjs"></script>
+</body></html>
